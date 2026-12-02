@@ -1,0 +1,46 @@
+body{
+    background-color:blueviolet;
+    color:white;
+    margin:40px;
+    padding:20px;
+    align-items: center;
+}
+h1{
+    color:turquoise;
+    text-align: center;
+}
+form{
+    background-color: white;
+    color: black;
+    padding: 20px;
+    box-shadow: 0 2px 8px;
+}
+label{
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+input{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+button{
+    background-color: turquoise;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: darkturquoise;
+}
+button[type="reset"]{
+    background-color: red;
+}
+button[type="reset"]:hover{
+    background-color: darkred;
+}

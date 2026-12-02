@@ -1,0 +1,40 @@
+<style>
+body{
+    background-color:blueviolet;
+    color:white;
+    margin:40px;
+    padding:20px;
+}
+h2{
+    color:black;
+}
+img{
+    border: 2px solid white;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
+ul,ol{
+    background-color:lightblue;
+    padding:20px;
+    border-radius: 8px;
+}
+li{
+    margin:10px;
+}
+table{
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+}
+th,td{
+    border: 1px solid white;
+    padding: 8px;
+    text-align: left;
+}
+th{
+    background-color:darkblue;
+}
+tr,td{
+    background-color:blue;
+    color:white;}
