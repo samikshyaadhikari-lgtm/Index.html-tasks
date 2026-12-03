@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Form</title>
+    <link rel="stylesheet" href="form.css" </head>
+
+<body>
+    <div class="Card">
+        <h1>Students Task Form</h1>
+        <p>Html Forms Practice</p>
+        <form method="post">
+            <fieldset>
+                <legend>Basic Input</legend>
+                <br>
+                <div class="row">
+                    <label for="Fullname">Fullname</label>
+                    <input type="text" id="fullname" placeholder="Enter your fullname" required>
+                    <small>Required.</small>
+                </div>
+                <div class="row">
+                    <label for="" password">Password</label>
+                    <input type="password" id="password" name="password" minlength="6" required>
+                    <small>Required.</small>
+                </div>
+                <br>
+                <div class="row">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    <small>Required.</small>
+
+                </div>
+                <br>
+                <div class="row">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" placeholder="Enter your age" required minlength="5">
+
+                </div>
+                <br>
+                <div class="row">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+977 XXXXXXXXXX">
+                </div>
+                <br>
+                <div class="row">
+                    <label for="portfolie">Portfoliio URL</label>
+                    <input type="url" id="portfolio" name="portfolio" placeholder="https://urwebsite.com">
+                    <small>URL must start with https://</small>
+                </div>
+
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Advances Form Elemnts</legend>
+                <div class="row">
+                    <label>Gender</label>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+                </div>
+                <br>
+                <div class="row">
+                    <label>Skills</label>
+                    <input type="checkbox" id="html" name="skills" value="html">
+                    <label for="html">html/label>
+                        <input type="checkbox" id="css" name="skills" value="css">
+                        <label for="css">css</label>
+                        <input type="checkbox" id="js" name="skills" value="javascript">
+                        <label for="js">Javcascript</label>
+                </div>
+                <br>
+                <div class="row">
+                    <label for="level">Course Level</label>
+                    <select id="level" name="level">
+                        <option value="beginner" selected>Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="Advanced">Advanced</option>
+                    </select>
+                </div>
+                <br>
+                <div class="row">
+                    <label for="about">About You</label>
+                    <textarea id="about" name="about" rows="4" placeholder="Write a short introduction"></textarea>
+
+                </div>
+                <br>
+                <div class="row">
+                    <label for="file">Upload Assignment</label>
+                    <input type="file" id="file" name="assignment" accept=".html, .pdf, .zip">
+
+                </div>
+                <br>
+                <input type="hidden" name="assignment_id" value="HTML-D4D5">
+                <div class="row">
+                    <label for="date">Date of Submission</label>
+                    <input type="date" id="date" name="date">
+                </div>
+                <br>
+                <div class="row">
+                    <label for="satisfaction">Satisfaction Level</label>
+                    <input type="range" id="satisfaction" name="satisfaction" required minlength="7" maxlength="90"
+                        value="7">
+
+                </div>
+                <br>
+                <div class="row">
+                    <label for="color">Favourite Theme Color</label>
+                    <input type="color" id="color" name="color">
+
+                </div>
+
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Forms Buttons</legend>
+                <div class="buttons">
+                    <button type="submit" class="submit">Submit</button>
+                    <button type="reset" class="reset">Reset</button>
+                    <button type="button" class="other">Button</button>
+                </div>
+            </fieldset>
+        </form>
+    </div>
+</body>
+
+</html>
